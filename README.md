@@ -17,6 +17,8 @@ Akalira 0.1 Delta is an Indonesian-focused GGUF LoRA adapter for coding, reasoni
 
 ## Download and requirements
 
+[Hugging Face model repository](https://huggingface.co/akalira/akalira-0.1-delta)
+
 [Download the verified Delta GGUF adapter (GitHub Releases)](https://github.com/Maulidan45/akalira-0.1-delta/releases/download/v0.1.0/akalira-0.1-delta-stage3-adapter.gguf)
 
 - Adapter: `akalira-0.1-delta-stage3-adapter.gguf`
