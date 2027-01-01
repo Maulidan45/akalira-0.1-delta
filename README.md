@@ -17,6 +17,8 @@ Akalira 0.1 Delta is an Indonesian-focused GGUF LoRA adapter for coding, reasoni
 
 ## Download and requirements
 
+[Download the verified Delta GGUF adapter (GitHub Releases)](https://github.com/Maulidan45/akalira-0.1-delta/releases/download/v0.1.0/akalira-0.1-delta-stage3-adapter.gguf)
+
 - Adapter: `akalira-0.1-delta-stage3-adapter.gguf`
 - Tested base: [GLM-4.7-Flash Q4_K_M GGUF by bartowski](https://huggingface.co/bartowski/zai-org_GLM-4.7-Flash-GGUF)
 - Exact base SHA-256: `42c0c1a30fe2f30097ffedd554a94c2d6abc5f95b8a35ce99cd523f78ef6711b`
