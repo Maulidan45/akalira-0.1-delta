@@ -1,0 +1,23 @@
+{
+  "file": "akalira-0.1-delta-stage3-adapter.gguf",
+  "bytes": 104739712,
+  "sha256": "5edc0fb5c58df1681522fdd780936252d8edd4d50bfa49ceb3bdcdf649db999e",
+  "gguf_version": 3,
+  "architecture": "deepseek2",
+  "adapter_type": "lora",
+  "rank": 64,
+  "alpha": 128,
+  "fp32_tensors": 188,
+  "parameters": 26181632,
+  "all_finite": true,
+  "each_tensor_nonzero": true,
+  "nonoverlapping_tensor_payloads": true,
+  "exact_file_end": true,
+  "metadata": {
+    "general.architecture": "deepseek2",
+    "general.type": "adapter",
+    "general.name": "LoRA Adapter",
+    "adapter.type": "lora",
+    "adapter.lora.alpha": 128.0
+  }
+}
